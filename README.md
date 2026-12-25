@@ -2,9 +2,11 @@
 
 *A Christmas short film without dialogue · San Francisco · 1977–2026*
 
-[**Watch the film on Devpost ↗**](https://devpost.com/software/my-lucky-charm) &nbsp; · &nbsp; [Behind the scenes](production.md) &nbsp; · &nbsp; [Tools and techniques](production.md#tools-and-techniques)
+[**Watch the film on YouTube ↗**](https://www.youtube.com/watch?v=pyHIii_EpA0) &nbsp; · &nbsp; [Behind the scenes](production.md) &nbsp; · &nbsp; [Tools and techniques](production.md#tools-and-techniques)
 
-![A Christmas sweater passes from Cindy in 1977 to Varshitha in 2026, 49 years later.](assets/timeline.svg)
+| Cindy · Christmas 1977 | Varshitha · San Francisco, 2026 |
+| :---: | :---: |
+| [![Cindy wearing the sweater beside a Christmas tree](assets/cindy-1977.png)](https://www.youtube.com/watch?v=pyHIii_EpA0) | [![Varshitha wearing the sweater on the beach near the Golden Gate Bridge](assets/varshitha-2026.png)](https://www.youtube.com/watch?v=pyHIii_EpA0) |
 
 ## Who wore it first?
 
@@ -30,6 +32,12 @@ Across **22 sequences**, gestures, glances and music carry the story. I created 
 
 I wanted the audience to feel a little reluctant when Cindy gives the sweater away. If we’ve grown attached to it too, we understand what a gift it is when someone else gets to wear it.
 
-The [Devpost gallery](https://devpost.com/software/my-lucky-charm) includes the original sweater sketch, the final scene storyboard, character studies and work in progress from Photoshop.
+Look closely at the two Polaroids. Cindy buttons the sweater up. Varshitha wears it open. The white trim and the little Santa on the chest give it away.
+
+| Front | Back |
+| :---: | :---: |
+| ![Black cardigan with red heart buttons, Santa, a snowflake and a blue star](assets/sweater-front.jpg) | ![Green wreath with a red bow above the words Merry Christmas](assets/sweater-back.jpg) |
+
+[**Watch My Lucky Charm on YouTube ↗**](https://www.youtube.com/watch?v=pyHIii_EpA0)
 
 **Thrift. Relove.**

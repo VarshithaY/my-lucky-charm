@@ -1,4 +1,4 @@
-[← My Lucky Charm](README.md) · [Film and production gallery ↗](https://devpost.com/software/my-lucky-charm)
+[← My Lucky Charm](README.md) · [Watch on YouTube ↗](https://www.youtube.com/watch?v=pyHIii_EpA0)
 
 # Behind the scenes
 
@@ -8,7 +8,11 @@ A character can change clothes between scenes. In this film, the clothes are how
 
 I started with a sketch to establish the design and composition. In Photoshop, I selected small areas of the garment and used Nano Banana to adjust the embroidery. Working in layers let me reposition a motif while protecting the surrounding knit. I feathered the edges of each mask so the new texture blended into the fabric.
 
-The [production gallery](https://devpost.com/software/my-lucky-charm) pairs the early design with a view of that layer work.
+| Front | Back |
+| :---: | :---: |
+| ![Black cardigan with red heart buttons, Santa, a snowflake and a blue star](assets/sweater-front.jpg) | ![Green wreath with a red bow above the words Merry Christmas](assets/sweater-back.jpg) |
+
+Red heart-shaped buttons run down the front. From behind, the wreath and its red bow make the sweater recognizable even when the wearer turns away.
 
 ## Two portraits of Cindy
 
@@ -17,6 +21,8 @@ The audience has to recognize Cindy twice. The first time she’s a teenager. Th
 I made separate references for young Cindy and older Cindy, keeping familiar facial features across both designs. Across the cast, ten reference sheets captured different angles, expressions, proportions, poses and wardrobe. A profile view helped with a turn of the head. A full-body pose gave a shot a reference for how the sweater should sit on the person wearing it.
 
 ## Planning 22 sequences
+
+![The sweater passes from Cindy to Varshitha over 49 years.](assets/timeline.svg)
 
 I planned each sequence around a change the viewer needed to notice. With no dialogue, the framing had to leave room for a reaction, and the cut had to come after the audience could read it.
 
@@ -43,4 +49,4 @@ I planned each sequence around a change the viewer needed to notice. With no dia
 | Adobe Firefly | Workspace for animating the prepared starting frames |
 | Google Veo 3.1 and Kling 3.0 Omni | Image-to-video generation with directed performance and camera movement |
 
-[Watch the finished film and see the storyboard for the closing scene ↗](https://devpost.com/software/my-lucky-charm)
+[Watch the finished film on YouTube ↗](https://www.youtube.com/watch?v=pyHIii_EpA0)
