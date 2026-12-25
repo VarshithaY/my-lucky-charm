@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252" role="img" aria-labelledby="title">
+<title id="title">The sweater's 49-year journey from Cindy in 1977 to Varshitha in 2026</title>
+<defs>
+<pattern id="trim" width="60" height="24" patternUnits="userSpaceOnUse">
+<path d="M1 12 12 2 23 12 12 22Z M31 12h22 M42 1v22 M34 4l16 16 M50 4 34 20" stroke="#ebc98c" stroke-width="3" fill="none"/>
+<circle cx="12" cy="12" r="3" fill="#fff3dc"/>
+</pattern>
+</defs>
+<rect width="1080" height="252" fill="#123f37"/>
+<rect y="12" width="1080" height="228" fill="url(#trim)"/>
+<rect y="42" width="1080" height="168" fill="#fff5e1"/>
+<path d="M248 126H440C490 126 472 179 540 179S590 126 640 126H832" fill="none" stroke="#a82f39" stroke-width="5" stroke-dasharray="10 6"/>
+<g fill="#a82f39"><circle cx="248" cy="126" r="8"/><circle cx="832" cy="126" r="8"/>
+<path d="M517 73Q540 96 563 73L590 84 618 134 593 148 579 123V163H501V123L487 148 462 134 490 84Z"/></g>
+<path d="M514 75Q540 108 566 75 M502 154H578 M502 112l10 9 10-9 9 9 9-9 9 9 9-9 10 9 10-9" fill="none" stroke="#ffebc1" stroke-width="5"/>
+<g text-anchor="middle" fill="#123f37" font-family="DejaVu Serif,serif" font-size="54" font-weight="bold">
+<text x="140" y="125">1977</text><text x="940" y="125">2026</text></g>
+<g text-anchor="middle" fill="#892333" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="24">
+<text x="140" y="164">Cindy</text><text x="940" y="164">Varshitha</text><text x="344" y="108">49 years</text><text x="734" y="108">One sweater</text>
+</g></svg>
